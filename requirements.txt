@@ -1,0 +1,13 @@
+# requirements.txt
+
+# Manejo de variables de entorno
+python-dotenv>=1.0.1
+
+# Cliente HTTP para APIs
+requests>=2.32.3
+
+# Cliente MQTT
+paho-mqtt>=2.1.0
+
+# Interacción con blockchain (Ethereum / Hyperledger compatibles con Web3)
+web3>=6.20.1
